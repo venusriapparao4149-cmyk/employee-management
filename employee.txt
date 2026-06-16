@@ -4,4 +4,4 @@ Employee Name: John
 Department: QA
 Salary: 5000
 Address: Delhi
-
+Email: john@test.com
